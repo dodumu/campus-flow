@@ -76,19 +76,45 @@ I checked that my working tree was clean and created pull request
 The pull request is open for review. It has not yet been merged.
 
 ---
-
 ## Overall Critical Evaluation of AI Assistance
 
-AI assistance helped me investigate errors, run tests, and
-understand the GitHub submission workflow. However, I did not
-treat AI-generated explanations as proof that my implementation
-was correct.
+AI assistance helped me debug my code, understand automated
+testing, and learn the Git and pull request workflow. However,
+I learned that AI-generated explanations and code must be
+verified against the actual project.
 
-I verified the implementation by running the test suite and
-checking the actual project files. The 15 passing tests provide
-evidence that the tested cases behave as expected, but additional
-testing and code review may still reveal issues.
+### Critical Evaluation: Debugging `create_ticket`
 
-This experience reinforced the importance of understanding,
-verifying, and critically evaluating AI assistance rather than
-accepting suggestions without checking them.
+During development, my unit tests could not import the
+`create_ticket` function. Rather than assuming the problem
+was with the tests, I inspected the saved `campusflow/tickets.py`
+file to check whether the function was actually defined there.
+
+This investigation helped me identify the difference between
+code discussed during a conversation and code saved in my
+project. It reinforced the importance of checking the actual
+source file before accepting an explanation about the cause
+of an error.
+
+### Evidence of Verification
+
+I ran the test suite using:
+
+`python3 -m unittest discover -s tests -v`
+
+All 15 tests passed. This provides evidence that the implemented
+functions pass the current test cases. However, passing tests
+does not guarantee that every edge case has been handled or
+that the entire application is complete.
+
+### Lessons Learned
+
+- AI is useful for explaining errors and suggesting debugging steps.
+- I must inspect my actual files instead of assuming suggested code
+  has been saved correctly.
+- Automated tests provide evidence, but their coverage has limits.
+- Code review and further testing are still necessary before integration.
+
+Overall, I learned to use AI as a development aid rather than
+a substitute for understanding, verification, and independent
+technical judgment.
