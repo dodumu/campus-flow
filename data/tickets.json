@@ -1,0 +1,12 @@
+[
+  {
+    "id": "T001",
+    "title": "Network Error",
+    "category": "Network",
+    "urgency": "medium",
+    "affected_users": 7,
+    "priority": "medium",
+    "status": "open",
+    "assigned_to": null
+  }
+]
